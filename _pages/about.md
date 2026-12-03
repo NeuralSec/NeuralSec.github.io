@@ -24,9 +24,21 @@ Outside of research, I love simple mathematical games like the [pirate game](htt
 # **News**
 <section class="news-board" aria-label="Recent news">
   <ol class="news-list">
-    <li class="news-item news-item--featured">
+    <li class="news-item">
+      <time class="news-date" datetime="2026-12">Dec. 2026</time>
+      <div class="news-copy">One SoK paper on unlearning with data availability protection has been accepted to USENIX Security '27.</div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2026-09">Sep. 2026</time>
+      <div class="news-copy">One paper on data availability authorization (oral) and three papers on unlearning, audio-language model safeguards, and red teaming have been accepted to NeurIPS '26.</div>
+    </li>
+    <li class="news-item">
       <time class="news-date" datetime="2025-11">Nov. 2025</time>
-      <div class="news-copy">Two papers on safeguarding audio-language models have been accepted to NeurIPS'25. One paper on red teaming video-language models has been accepted to AAAI'26.</div>
+      <div class="news-copy">One papers on prompt inference for vision models has been accepted to USENIX Security '26.</div>
+    </li>
+    <li class="news-item">
+      <time class="news-date" datetime="2025-11">Nov. 2025</time>
+      <div class="news-copy">Two papers on safeguarding audio-language models have been accepted to NeurIPS '25. One paper on red teaming video-language models has been accepted to AAAI '26.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2025-06">Jun. 2025</time>
@@ -38,59 +50,55 @@ Outside of research, I love simple mathematical games like the [pirate game](htt
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2025-01">Jan. 2025</time>
-      <div class="news-copy">One paper on certified robustness of deep reinforcement learning and two papers on perturbative protections for audio data have been accepted to USENIX Security'25 Cycle 1.</div>
+      <div class="news-copy">One paper on certified robustness of deep reinforcement learning and two papers on perturbative protections for audio data have been accepted to USENIX Security '25 Cycle 1.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2025-01">Jan. 2025</time>
-      <div class="news-copy">One paper on AI model availability control via modulation has been accepted to WWW'25.</div>
+      <div class="news-copy">One paper on AI model availability control via modulation has been accepted to WWW '25.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2024-11">Nov. 2024</time>
-      <div class="news-copy">Our paper on certified learnability and another on reinforcement unlearning have been accepted to NDSS'25.</div>
+      <div class="news-copy">Our paper on certified learnability and another on reinforcement unlearning have been accepted to NDSS '25.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2024-07">Jul. 2024</time>
-      <div class="news-copy">I am invited to serve as a PC member for <a href="https://satml.org/">IEEE SaTML'25</a>.</div>
+      <div class="news-copy">I am invited to serve as a PC member for <a href="https://satml.org/">IEEE SaTML '25</a>.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2024-06">Jun. 2024</time>
-      <div class="news-copy">I am invited to serve as a PC member for <a href="https://lamps-ccs.com">CCS'24-LAMPS</a> and the proceedings chair for <a href="https://ajcai2024.org/">AJCAI'24</a>.</div>
+      <div class="news-copy">I am invited to serve as a PC member for <a href="https://lamps-ccs.com">CCS '24-LAMPS</a> and the proceedings chair for <a href="https://ajcai2024.org/">AJCAI '24</a>.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2024-05">May. 2024</time>
-      <div class="news-copy">Our paper improving double sampling smoothing for addressing curse of dimensionality in randomized smoothing is accepted to ICML'24.</div>
+      <div class="news-copy">Our paper improving double sampling smoothing for addressing curse of dimensionality in randomized smoothing is accepted to ICML '24.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2024-04">Apr. 2024</time>
-      <div class="news-copy">I am invited to serve as a TPC member for <a href="https://www.ndss-symposium.org/ndss2025/">NDSS'25</a>.</div>
+      <div class="news-copy">I am invited to serve as a TPC member for <a href="https://www.ndss-symposium.org/ndss2025/">NDSS '25</a>.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2024-03">Mar. 2024</time>
-      <div class="news-copy">Two papers are accepted to IEEE SP'24 workshop and TDSC, respectively.</div>
+      <div class="news-copy">Two papers are accepted to IEEE SP '24 workshop and TDSC, respectively.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2023-12">Dec. 2023</time>
-      <div class="news-copy">Our paper in reinforcement adversarial attack against video recognition is accepted to AAAI'24.</div>
+      <div class="news-copy">Our paper in reinforcement adversarial attack against video recognition is accepted to AAAI '24.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2023-10">Oct. 2023</time>
-      <div class="news-copy">One paper in face recognition anti-spoofing is accepted to NeurIPS'23.</div>
+      <div class="news-copy">One paper in face recognition anti-spoofing is accepted to NeurIPS '23.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2023-09">Sep. 2023</time>
-      <div class="news-copy">I will serve as a reviewer for TheWebConf'24.</div>
-    </li>
-    <li class="news-item">
-      <time class="news-date" datetime="2023-06">Jun. 2023</time>
-      <div class="news-copy">I am invited to serve as a PC member for ACISP'24.</div>
+      <div class="news-copy">I will serve as a reviewer for TheWebConf '24.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2022-11">Nov. 2022</time>
-      <div class="news-copy">One paper in style-transfer-based adversarial attack against video classification systems is accepted to IEEE SP'23.</div>
+      <div class="news-copy">One paper in style-transfer-based adversarial attack against video classification systems is accepted to IEEE SP '23.</div>
     </li>
     <li class="news-item">
       <time class="news-date" datetime="2022-10">Oct. 2022</time>
-      <div class="news-copy">Our paper in neural backdoor detection is accepted to NDSS'23.</div>
+      <div class="news-copy">Our paper in neural backdoor detection is accepted to NDSS '23.</div>
     </li>
   </ol>
 </section>
