@@ -33,7 +33,7 @@ Outside of research, I love simple mathematical games like the [pirate game](htt
       <div class="news-copy">One paper on data availability authorization (oral) and three papers on unlearning, audio-language model safeguards, and red teaming have been accepted to NeurIPS '26.</div>
     </li>
     <li class="news-item">
-      <time class="news-date" datetime="2025-11">Nov. 2025</time>
+      <time class="news-date" datetime="2025-12">Dec. 2025</time>
       <div class="news-copy">One papers on prompt inference for vision models has been accepted to USENIX Security '26.</div>
     </li>
     <li class="news-item">
