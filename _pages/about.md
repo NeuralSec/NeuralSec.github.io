@@ -135,11 +135,11 @@ Outside of research, I love simple mathematical games like the [pirate game](htt
       <ul class="research-leaves">
         <li>
           <span>Perturbative availability poisons</span>
-          <em>NDSS '25, USENIX Sec '25</em>
+          <em>NDSS '25, USENIX Sec '25, ...</em>
         </li>
         <li>
           <span>Perturbative protections and unlearning</span>
-          <em>NDSS '25, NeurIPS '25...</em>
+          <em>NDSS '25, NeurIPS '25, ...</em>
         </li>
       </ul>
     </article>
@@ -149,11 +149,11 @@ Outside of research, I love simple mathematical games like the [pirate game](htt
       <ul class="research-leaves">
         <li>
           <span>Red teaming and robustness evaluation</span>
-          <em>SP '23, AAAI '24...</em>
+          <em>SP '23, AAAI '24, ...</em>
         </li>
         <li>
           <span>Defenses against backdoors and adversarial attacks</span>
-          <em>NDSS '23, NeurIPS '23, ACSAC '19...</em>
+          <em>NDSS '23, NeurIPS '23, ACSAC '19, ...</em>
         </li>
       </ul>
     </article>
